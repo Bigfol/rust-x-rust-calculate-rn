@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "rust-to-rust-calculate",
+    "name": "РастНаРаст - Калькулятор",
     "slug": "rust-to-rust-calculate",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -16,7 +16,8 @@
         "foregroundImage": "./assets/images/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "com.bigfol.rusttorustcalculate"
     },
     "web": {
       "bundler": "metro",
@@ -33,10 +34,17 @@
           "resizeMode": "contain",
           "backgroundColor": "#ffffff"
         }
-      ]
+      ],
+      "expo-audio"
     ],
     "experiments": {
       "typedRoutes": true
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "40323ccf-9f4b-46db-9b23-a589fe952977"
+      }
     }
   }
 }
